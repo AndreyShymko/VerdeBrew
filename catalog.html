@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог — Verde Brew</title>
+  <meta name="description" content="Каталог Verde Brew: кава в зернах та дріп-кава." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">Verde Brew</a>
+      <nav class="nav">
+        <a href="index.html">Головна</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="product.html?id=beans-1">Картка товару</a>
+        <a href="#cart" class="cart-link" data-open-cart>Кошик <span class="cart-badge">0</span></a>
+      </nav>
+      <button class="menu-toggle" aria-label="Відкрити меню">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head catalog-head">
+        <div>
+          <p class="eyebrow">Каталог</p>
+          <h1>Кава в зернах та дріпи</h1>
+        </div>
+        <p class="catalog-subtitle">20 позицій зерна та 7 позицій дріп-кави у сучасному мінімалістичному каталозі.</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Пошук за назвою або смаком" />
+        </div>
+        <select id="categoryFilter">
+          <option value="all">Усі категорії</option>
+          <option value="beans">Кава в зернах</option>
+          <option value="drip">Дріп-кава</option>
+        </select>
+        <select id="roastFilter">
+          <option value="all">Усі обсмаження</option>
+          <option value="light">Світле</option>
+          <option value="medium">Середнє</option>
+          <option value="dark">Темне</option>
+        </select>
+      </div>
+
+      <div class="results-line"><span id="resultsCount">0</span> товарів знайдено</div>
+      <div class="product-grid" id="catalog-grid"></div>
+    </div>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Кошик</h2>
+      <button class="cart-close" data-close-cart>×</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-note">Візуальний кошик для демонстрації структури магазину.</p>
+      <div id="cart-items"></div>
+    </div>
+    <div class="cart-footer">
+      <button class="btn btn-primary btn-full">Оформити замовлення</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© Verde Brew 2026</span>
+      <span>Розробник: Андрій Шимко, 2026</span>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
